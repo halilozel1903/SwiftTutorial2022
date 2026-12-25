@@ -1,62 +1,58 @@
-import UIKit
-
-// Here, the compiler automatically figures
-var number = 2022 // number is a variable storing
-
-
-// Here, the compiler automatically figures out that number is a variable of the Int type.
+// A variable stores a value that can change. "var" declares it.
+// The value is a whole number, so Swift works out that the type is Int.
+var number = 2022
 print(number)
 
+number = 2026
+print(number)
 
-// In Swift, we use "var" keyword to declare variables.
-
+// The type can also be written out. A String holds text, and an Int holds whole numbers.
 var userName: String
 var userId: Int
 
+// "=" gives a variable its value. It needs one before it is used.
+userName = "halil"
+userId = 1
+print(userName, userId)
 
-// userName is a variable of type String. It can just store textual values.
+// The type of a variable cannot change.
+// userId = "one" -> cannot assign value of type 'String' to type 'Int'
 
-// userId is a variable of type Int. It can just store integer values.
-
-// In Swift, We cannot change the type of a variable once it's declared.
-
-
-// The type of the variable is defined
-var tvSeriesName: String
-
-// We can assign values to variables using the "=" operator.
-tvSeriesName = "New Amsterdam"
-
-// Displayed on the screen.
+var tvSeriesName: String = "New Amsterdam"
 print(tvSeriesName)
 
-// We can change the value of an existing variable
 tvSeriesName = "Chicago Fire"
-
-// New value displayed on the screen.
 print(tvSeriesName)
 
+// \( ) puts a value into a text.
+print("I am watching \(tvSeriesName)")
 
-// The Rules for naming variables
- 
-/// Variables names must start with either a letter(h,a,etc.), an underscore (_)
- 
+// MARK: Names
+
+// A name starts with a letter or an underscore (_).
 var greeting = "how you doin'"
 var _greeting = "how are you doing?"
+print(greeting, _greeting)
 
-/// Variable names cannot start with numbers, the dollar sign($)
-
+// It cannot start with a number or a dollar sign ($).
 // var 1number = 1 -> invalid name
 // var $dollar = 19.00 -> invalid name
 
+// Upper and lower case letters are different.
+var Greeting = "hello"
+print(Greeting)
 
-// A constant is  special type of variable whose value cannot be changed.
+// MARK: Constants
 
-let birthday = 1997
+// A constant is a value that cannot change. "let" declares it.
+let birthYear = 1997
+print(birthYear)
+// birthYear = 1996 -> cannot assign to value: 'birthYear' is a 'let' constant
 
-// birthday = 1996 -> Cannot assign to value: 'birthday' is a 'let' constant
+// A constant can get its value later, but only once and before it is used.
+let name: String
+// print(name) -> constant 'name' used before being initialized
+name = "Halil"
+print(name)
 
-let name:String
-// print(name) -> Constant 'name' used before being initialized
-
-// If you are sure that the value of a variable won't change throughout the app, it's recommended to use "let".
+// Use "let" when the value does not change, and "var" only when it does.

@@ -1,51 +1,34 @@
-# Swift 🕊 Tutorial 💻 & 2️⃣ 0️⃣ 2️⃣ 3️⃣
+# Swift Tutorial
 
-![Screenshot](https://miro.medium.com/max/1400/1*4IWsNF0FGF9zhMuipgN5Tw.jpeg)
+[![CI](https://github.com/halilozel1903/SwiftTutorial2022/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/SwiftTutorial2022/actions/workflows/ci.yml)
 
-Swift is a powerful and intuitive programming language developed by Apple for building applications for `iOS`, `iPadOS`, `macOS`, `watchOS`, `tvOS`, and Linux. It's a general-purpose language that can also be used for server-side development and networking applications. Swift is known for its concise syntax, modern features, and safety-oriented design.
+Swift from the beginning, one Xcode playground per topic. Each lesson is short code with comments that explain it.
 
-## The Goal of the Project ℹ️
+## Lessons
 
-Starting with the most basic topics related to `Swift 5.9.1`, learning advanced topics both by myself and creating an interactive project by sharing the information I learned with you. We will learn new structures every day and improve ourselves in `Swift`.
+| | Lesson | What it covers |
+| :---: | :--- | :--- |
+| 1 | [Hello World](%2301-HelloWorld.playground/Contents.swift) | `print`, its separator and terminator, comments |
+| 2 | [Variables & Constants](%2302-Variables%26Constants.playground/Contents.swift) | `var` and `let`, types, text with values in it, rules for names |
 
-## Content of the Project 👀
-It is a project that contains various information and examples about the basics of programming with `Swift 5.9.1`. You will find interesting and beautiful information from each other.
+## Run it
 
-## Lessons 🎬 - To Be Continued 👀
+Open a `.playground` in Xcode and press the run button.
 
-1. [Hello World](https://github.com/halilozel1903/SwiftTutorial2022/blob/main/%2301-HelloWorld.playground/Contents.swift)
-2. [Variables&Constants](https://github.com/halilozel1903/SwiftTutorial2022/blob/main/%2302-Variables%26Constants.playground/Contents.swift)
+The lessons use no Apple framework, so they also run in a terminal on macOS, Linux and Windows:
 
-
-## Resources 📚
-
--  https://docs.swift.org/swift-book/
--  https://www.udemy.com/course/ios-gelistirme-kursu
--  https://www.programiz.com/swift-programming
-
-
-## License ℹ️
+```sh
+swift "#01-HelloWorld.playground/Contents.swift"
 ```
-MIT License
 
-Copyright (c) 2025 Halil OZEL
+CI runs every lesson with Swift 6.4.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Resources
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+- [The Swift Programming Language](https://docs.swift.org/swift-book/)
+- [Learn Swift Programming (Programiz)](https://www.programiz.com/swift-programming)
+- [iOS Geliştirme Kursu (Udemy, in Turkish)](https://www.udemy.com/course/ios-gelistirme-kursu)
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
- 
+## License
+
+[MIT](LICENSE)
