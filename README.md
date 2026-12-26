@@ -4,6 +4,8 @@
 
 Swift from the beginning, one Xcode playground per topic. Each lesson is short code with comments that explain it.
 
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of swift &quot;#02-Variables&amp;Constants.playground/Contents.swift&quot;">
+
 ## Lessons
 
 | | Lesson | What it covers |
